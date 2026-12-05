@@ -225,3 +225,6 @@ thresholds against a labelled set, and a live (not post-hoc) view of the trace.
 I used Claude Code, an AI coding assistant, while building this: it helped draft modules and tests from my design, and I
 reviewed, ran and changed the code. The design decisions (tool granularity, where the LLM does and
 doesn't decide, the verification gate, the sandbox) are written up in [docs/DESIGN.md](docs/DESIGN.md).
+
+## Verification
+[![M8ven Score](https://m8ven.ai/badge/mcp/dsingh0304-bodhan-tool-agent-33aquj?v=660351ca270cced7351b84c6fc26bdb1)](https://m8ven.ai/mcp/dsingh0304-bodhan-tool-agent-33aquj?s=readme)
